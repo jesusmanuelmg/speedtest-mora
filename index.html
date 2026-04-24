@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistemas Mora - Network Core</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="dark">
+    <div class="macos-wallpaper"></div>
+
+    <div class="apple-container">
+        <nav class="apple-nav">
+            <label class="neumorphic-switch">
+                <input type="checkbox" id="theme-toggle" onchange="toggleTheme()">
+                <div class="switch-slider"></div>
+            </label>
+        </nav>
+
+        <main class="glass-card">
+            <header>
+                <span class="mora-tag">SISTEMAS MORA</span>
+                <h1>Network Core</h1>
+            </header>
+
+            <div class="gauge-apple">
+                <div class="speed-content">
+                    <span id="mbps-display">0.0</span>
+                    <small>Mbps</small>
+                </div>
+            </div>
+
+            <div class="stats-row">
+                <div class="pill">
+                    <label>LATENCIA</label>
+                    <p><span id="ping-val">--</span>ms</p>
+                </div>
+                <div class="pill">
+                    <label>ESTABILIDAD</label>
+                    <p><span id="stab-val">--</span>ms</p>
+                </div>
+            </div>
+
+            <button id="start-btn" class="ios-btn" onclick="startTest()">INICIAR PRUEBA</button>
+
+            <footer>
+                <div class="footer-status">
+                    <span><i class="fas fa-wifi"></i> Wi-Fi 6</span>
+                    <span id="clock">00:00:00</span>
+                </div>
+            </footer>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
